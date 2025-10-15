@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thông Báo Chung - DAA.UIT</title>
+  <link rel="stylesheet" href="app.css"> <!-- Link to your CSS if you have one -->
+  <style>
+    /* ====== BASIC RESET ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    /* ====== HEADER SECTION ====== */
+    .header-banner {
+      background-color: #f04c23;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .header-banner img {
+      vertical-align: middle;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: white;
+      border-bottom: 1px solid #ddd;
+      padding: 10px 40px;
+    }
+
+    .nav-left img {
+      height: 40px;
+      vertical-align: middle;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      font-weight: bold;
+    }
+
+    .nav-links a {
+      color: black;
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: #007bff;
+    }
+
+    .subscribe-btn {
+      background: white;
+      border: 2px solid black;
+      padding: 5px 12px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .menu-bar {
+      display: flex;
+      justify-content: center;
+      background-color: #00a1d6;
+      padding: 10px 0;
+      gap: 30px;
+    }
+
+    .menu-bar a {
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .menu-bar a:hover {
+      text-decoration: underline;
+    }
+
+    /* ====== NOTICE SECTION ====== */
+    .notice-container {
+      width: 800px;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      margin: 40px auto;
+    }
+
+    .notice-header {
+      color: #0056d2;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 12px 16px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .notice-list {
+      list-style: none;
+      margin: 0;
+      padding: 16px;
+    }
+
+    .notice-list li {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .notice-list li::before {
+      content: "›";
+      color: #e74c3c;
+      margin-right: 6px;
+    }
+
+    .notice-list a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    .notice-list a:hover {
+      text-decoration: underline;
+    }
+
+    .new {
+      color: #ff0000;
+      font-weight: bold;
+    }
+
+    .see-more {
+      text-align: right;
+      padding: 10px 16px 16px;
+    }
+
+    .see-more a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .see-more a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <div class="header-banner">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFUbSYPX1bDwE68pAEXBmcP0IkAOCNHFRZUg&s" alt="ELCA" height="40">
+    <span style="font-weight:bold; margin-left:10px;">SENIOR JAVA DEVELOPER</span>
+    <span style="margin-left:20px;">Thu nhập đến $2,000 • Được đào tạo & hướng dẫn bài bản</span>
+    <button style="margin-left:20px; background:white; color:red; border:none; font-weight:bold;">ỨNG TUYỂN NGAY!</button>
+  </div>
+
+  <div class="header-nav">
+    <div class="nav-left">
+      <img src="https://d3hi6wehcrq5by.cloudfront.net/itnavi-blog/Website%20t%C3%ACm%20vi%E1%BB%87c%20IT%205.png" alt="TopITWorks">
+    </div>
+
+    <div class="nav-links">
+      <a href="#">CÔNG VIỆC</a>
+      <a href="#">CÔNG TY IT</a>
+      <a href="#">BLOGS</a>
+      <a href="#">DIỄN ĐÀN IT</a>
+      <a href="#">VIỆC LÀM GỢI Ý</a>
+    </div>
+
+    <button class="subscribe-btn">SUBSCRIBE</button>
+  </div>
+
+  <div class="menu-bar">
+    <a href="#">Talent story</a>
+    <a href="#">Developer's Life</a>
+    <a href="#">Interview tips</a>
+    <a href="#">Tech news</a>
+  </div>
+
+  <!-- ====== NOTICE SECTION ====== -->
+  <div class="notice-container">
+    <div class="notice-header">THÔNG BÁO CHUNG</div>
+    <ul class="notice-list">
+      <li><a href="#">Thông báo lịch thi tập trung Giữa kỳ học kỳ 1 năm học 2025-2026</a> - 03/10/2025 - 09:34 - <span class="new">mới</span></li>
+      <li><a href="#">Thông báo khảo sát lấy ý kiến sinh viên về dịch vụ hỗ trợ năm 2025</a> - 03/10/2025 - 08:15 - <span class="new">mới</span></li>
+      <li><a href="#">Thông báo về việc thu học phí học kỳ 1, NH 2025-2026 trình độ ĐTĐH - K2025</a> - 26/08/2025 - 15:25</li>
+      <li><a href="#">Thông báo thu học phí học kỳ 1, năm học 2025-2026 - Khóa 2024 trở về trước</a> - 26/08/2025 - 15:23</li>
+      <li><a href="#">Về việc học của lớp SS007.17, SS009.P13, SS009.P14</a> - 16/10/2024 - 09:53</li>
+      <li><a href="#">Thông báo về việc xét miễn các môn anh văn 1, 2 và 3 đợt 2 trong học kỳ 1 năm học 2025-2026 cho sinh viên chính quy chương trình đào tạo đại trà và chương trình chuẩn</a> - 01/10/2025 - 09:01 - <span class="new">mới</span></li>
+      <li><a href="#">Thông báo Kỳ thi Olympic Toán học sinh viên và học sinh toàn quốc năm học 2025-2026</a> - 29/09/2025 - 10:09 - <span class="new">mới</span></li>
+      <li><a href="#">Thông tin về Buổi tư vấn tuyển sinh CTĐT trình độ thạc sĩ đợt 2/2025 trên các trang thông tin điện tử</a> - 17/09/2025 - 15:21 - <span class="new">mới</span></li>
+      <li><a href="#">Thông báo Quyết định công nhận Tốt nghiệp đợt 3 năm 2025</a> - 11/09/2025 - 09:59</li>
+      <li><a href="#">Thông báo lịch thi Kỹ năng nói ngày 08/9/2025 - dành cho sinh viên thi anh văn đầu vào năm 2025</a> - 06/09/2025 - 19:05</li>
+    </ul>
+    <div class="see-more"><a href="#">Xem thêm »</a></div>
+  </div>
+
+</body>
+</html>
